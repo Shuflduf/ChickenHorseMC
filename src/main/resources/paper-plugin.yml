@@ -1,0 +1,6 @@
+name: ChickenHorse
+version: '${version}'
+
+main: xyz.shuflduf.chickenhorse.chickenHorse.ChickenHorse
+api-version: '26.2'
+load: POSTWORLD
