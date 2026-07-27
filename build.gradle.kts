@@ -6,10 +6,12 @@ plugins {
 repositories {
     mavenCentral()
     maven("https://repo.papermc.io/repository/maven-public/")
+    maven("https://repo.onarandombox.com/content/groups/public/")
 }
 
 dependencies {
     compileOnly("io.papermc.paper:paper-api:26.2.build.+")
+    compileOnly("org.mvplugins.multiverse.core:multiverse-core:5.7.3")
 }
 
 java {
@@ -23,6 +25,10 @@ tasks {
         // Your plugin's jar (or shadowJar if present) will be used automatically.
         minecraftVersion("26.2")
         jvmArgs("-Xms2G", "-Xmx2G")
+        downloadPlugins {
+            modrinth("multiverse-core", "5.7.3")
+            github("NicoNekoDev", "VoidGen", "2.3.8", "VoidGen-2.3.8.jar")
+        }
     }
 
     processResources {
