@@ -2,8 +2,6 @@ package xyz.shuflduf.chickenhorse.chickenHorse;
 
 import net.kyori.adventure.text.Component;
 
-import java.util.Date;
-
 import org.bukkit.Bukkit;
 import org.bukkit.World.Environment;
 import org.bukkit.event.EventHandler;
